@@ -1,0 +1,12 @@
+# Compiled classes
+*.class
+
+# Files the programs write at runtime
+file-io/outtest.txt
+file-io/student.dat
+file-io/student.txt
+
+# Editors
+.vscode/
+.idea/
+*.iml
